@@ -1,0 +1,84 @@
+/* ============================================
+   Workforce Attrition Dashboard — Custom Styles
+   Palo Alto Networks Theme
+   ============================================ */
+
+/* Global font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main header */
+h1 {
+    color: #00C853 !important;
+}
+
+/* Metric cards */
+[data-testid="stMetricValue"] {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #1a1a2e !important;
+}
+
+[data-testid="stSidebar"] .css-1d391kg {
+    background-color: #1a1a2e !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #00C853;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background-color: #00E676;
+    box-shadow: 0 4px 12px rgba(0, 200, 83, 0.3);
+}
+
+/* Divider */
+hr {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Cards effect */
+.stMetric {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Selectbox */
+.stSelectbox > div > div {
+    border-radius: 8px;
+}
+
+/* Slider */
+.stSlider > div > div > div {
+    background-color: #00C853 !important;
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    border-bottom-color: #00C853 !important;
+    color: #00C853 !important;
+}
