@@ -3,6 +3,8 @@
 **Author**: [Pranshu Sharan](https://github.com/pranshusharan10-hue)  
 **Date**: June 2026  
 **Format**: Structured Technical Report  
+**Live Application**: [Interactive Streamlit Dashboard](https://workforce-attrition-analysis-paloalto-tw6wcvpyoiklqtc7fqutfb.streamlit.app/)  
+
 
 
 ---

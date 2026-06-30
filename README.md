@@ -1,12 +1,15 @@
 # 🏢 Workforce Attrition Patterns & Risk Hotspot Analysis at Palo Alto Networks
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![Streamlit App](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B.svg)](https://streamlit.io/)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B.svg)](https://workforce-attrition-analysis-paloalto-tw6wcvpyoiklqtc7fqutfb.streamlit.app/)
 [![ML Model](https://img.shields.io/badge/Model-Logistic%20Regression%20%2B%20SMOTE-green.svg)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-Enabled-orange.svg)](https://xgboost.readthedocs.io/)
 [![SHAP](https://img.shields.io/badge/SHAP-Interpretability-blueviolet.svg)](https://shap.readthedocs.io/)
 
 This repository contains the end-to-end Machine Learning and Diagnostic Analytics pipeline for employee attrition patterns and risk hotspot analysis at **Palo Alto Networks**. 
+
+🔗 **Live Interactive App**: [Workforce Attrition Dashboard](https://workforce-attrition-analysis-paloalto-tw6wcvpyoiklqtc7fqutfb.streamlit.app/)
+
 
 Developed as a professional deliverables package for a **Machine Learning Internship**, this project integrates **Exploratory Data Analysis (EDA)**, **5 classification models** (Logistic Regression, XGBoost, Random Forest, SVM, KNN) with **SMOTE** class-balancing, **SHAP (Shapley Additive exPlanations)** interpretability, and a **multi-page Streamlit Dashboard** to help HR leaders move from reactive decisions to evidence-driven workforce retention.
 

@@ -211,5 +211,9 @@ streamlit run streamlit_app/app.py
 The evaluator's web browser will open to the dashboard at `http://localhost:8501/`.
 
 ---
-**Prepared by**: [Pranshu Sharan](https://github.com/pranshusharan10-hue)  
+**Prepared for**: Evaluation Committee / Internship Mentors  
+**Author**: [Pranshu Sharan](https://github.com/pranshusharan10-hue)  
+**Date**: June 2026  
 **Github Repository**: `https://github.com/pranshusharan10-hue/Workforce-Attrition-Analysis-PaloAlto`  
+**Live Interactive App**: [Workforce Attrition Dashboard](https://workforce-attrition-analysis-paloalto-tw6wcvpyoiklqtc7fqutfb.streamlit.app/)  
+
