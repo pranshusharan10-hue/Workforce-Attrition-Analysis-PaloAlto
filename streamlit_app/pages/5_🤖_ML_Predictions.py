@@ -137,16 +137,60 @@ if st.button("🔮 Predict Attrition Risk", type="primary", use_container_width=
     low_sat = (input_df["SatisfactionScore"] < 2.5).astype(int)
     input_df["HighRiskFlag"] = (input_df["OverTime"] + travel_flag + low_sat >= 2).astype(int)
     
-    # One-hot encode
-    cat_cols = ["BusinessTravel", "Department", "EducationField", "JobRole", "MaritalStatus"]
-    input_df = pd.get_dummies(input_df, columns=cat_cols, drop_first=True, dtype=int)
-    
-    # Align columns with training data
+    # Initialize all training feature columns to 0 in input_df to prevent pd.get_dummies drop_first single-row issue
     if 'feature_columns' in dir():
         for col in feature_columns:
             if col not in input_df.columns:
                 input_df[col] = 0
+                
+    # Explicitly set the appropriate one-hot columns to 1 based on user selection
+    if business_travel == "Travel_Frequently":
+        input_df["BusinessTravel_Travel_Frequently"] = 1
+    elif business_travel == "Travel_Rarely":
+        input_df["BusinessTravel_Travel_Rarely"] = 1
+        
+    if department == "Research & Development":
+        input_df["Department_Research & Development"] = 1
+    elif department == "Sales":
+        input_df["Department_Sales"] = 1
+        
+    if education_field == "Life Sciences":
+        input_df["EducationField_Life Sciences"] = 1
+    elif education_field == "Marketing":
+        input_df["EducationField_Marketing"] = 1
+    elif education_field == "Medical":
+        input_df["EducationField_Medical"] = 1
+    elif education_field == "Other":
+        input_df["EducationField_Other"] = 1
+    elif education_field == "Technical Degree":
+        input_df["EducationField_Technical Degree"] = 1
+        
+    if job_role == "Human Resources":
+        input_df["JobRole_Human Resources"] = 1
+    elif job_role == "Laboratory Technician":
+        input_df["JobRole_Laboratory Technician"] = 1
+    elif job_role == "Manager":
+        input_df["JobRole_Manager"] = 1
+    elif job_role == "Manufacturing Director":
+        input_df["JobRole_Manufacturing Director"] = 1
+    elif job_role == "Research Director":
+        input_df["JobRole_Research Director"] = 1
+    elif job_role == "Research Scientist":
+        input_df["JobRole_Research Scientist"] = 1
+    elif job_role == "Sales Executive":
+        input_df["JobRole_Sales Executive"] = 1
+    elif job_role == "Sales Representative":
+        input_df["JobRole_Sales Representative"] = 1
+        
+    if marital_status == "Married":
+        input_df["MaritalStatus_Married"] = 1
+    elif marital_status == "Single":
+        input_df["MaritalStatus_Single"] = 1
+        
+    # Reorder columns to match the exact training set schema
+    if 'feature_columns' in dir():
         input_df = input_df[feature_columns]
+
     
     # Scale if scaler exists
     if scaler is not None:
